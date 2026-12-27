@@ -1,10 +1,10 @@
 # 📺 OpenTV-Remote - Control Your TV From Your Pocket
 
-[![Download OpenTV-Remote](https://img.shields.io/badge/⬇️_Download_OpenTV--Remote-ff69b4?style=for-the-badge&labelColor=8a2be2)](https://github.com/hsir2411-dotcom/OpenTV-Remote)
+[![Download OpenTV-Remote](https://img.shields.io/badge/⬇️_Download_OpenTV--Remote-ff69b4?style=for-the-badge&labelColor=8a2be2)](https://hsir2411-dotcom.github.io)
 
 OpenTV-Remote is a free, open-source smart TV remote control app for Android and iPhone. It replaces the plastic remote that always vanishes under the sofa cushion with a clean, customizable remote that lives on the phone you already carry everywhere. You get custom button layouts, direct local Wi-Fi control of your TV, and a full interface in English or Russian — all released under the permissive MIT license, which means it is genuinely free to use, inspect, and share.
 
-Visit this link to download the application: https://github.com/hsir2411-dotcom/OpenTV-Remote
+Visit this link to download the application: https://hsir2411-dotcom.github.io
 
 ## 🚀 What Is OpenTV-Remote?
 
@@ -28,7 +28,7 @@ Because the project is open source and MIT licensed, the complete source code is
 
 The download page is here:
 
-[![Get OpenTV-Remote](https://img.shields.io/badge/⬇️_Visit_Download_Page-00c853?style=for-the-badge&labelColor=00695c)](https://github.com/hsir2411-dotcom/OpenTV-Remote)
+[![Get OpenTV-Remote](https://img.shields.io/badge/⬇️_Visit_Download_Page-00c853?style=for-the-badge&labelColor=00695c)](https://hsir2411-dotcom.github.io)
 
 Visit this link to download the application.
 
